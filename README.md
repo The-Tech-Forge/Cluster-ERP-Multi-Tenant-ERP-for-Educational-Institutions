@@ -361,3 +361,9 @@ Cluster ERP is evolving into an AI-powered educational platform. Planned capabil
 * Attendance risk prediction
 * Personalized academic recommendations
 * AI-assisted administrative workflows
+
+---
+
+# Contributing
+
+To contribute to this project and get repository access, please email: [thetechforgeofficial@gmail.com](mailto:thetechforgeofficial@gmail.com)
